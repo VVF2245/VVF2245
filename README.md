@@ -1,7 +1,5 @@
-<h1 align="center">Luis Hernández</h1>
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=2C9FD9&center=true&vCenter=true&width=600&lines=Software+Engineering+student;Java+%7C+Spring+Boot+%7C+React;Backend+and+full-stack+development" alt="Software Engineering student. Java, Spring Boot and React. Backend and full-stack development.">
+  <img src="./terminal.svg" width="640" alt="Terminal: Luis Hernández, Software Engineering student at the University of Seville. Java, Spring Boot, React, TypeScript and MySQL.">
 </p>
 
 <p align="center">
@@ -13,7 +11,7 @@
 
 Third-year Software Engineering student at the **University of Seville**. I build backends with Java and Spring Boot and connect them to React frontends. I'm also interested in requirements analysis and software quality. I have studied and lived in Germany, Ireland and the UK.
 
-Currently learning **TypeScript** and **Astro**.
+Currently deepening my **TypeScript** and learning **Astro**.
 
 ### Projects
 
@@ -26,7 +24,7 @@ Currently learning **TypeScript** and **Astro**.
 | Area | Technologies |
 |---|---|
 | Backend | Java, Spring Boot, JPA / Hibernate |
-| Frontend | React, JavaScript, HTML, CSS |
+| Frontend | React, TypeScript, JavaScript, HTML, CSS |
 | Database | MySQL |
 | Testing and tools | JUnit 5, Postman, Maven, Git |
 
